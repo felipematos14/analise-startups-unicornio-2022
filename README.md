@@ -121,13 +121,6 @@ Dimensão: **1.186 linhas × 7 colunas**.
    ```
 4. Execute as células em ordem.
 
-## 🔮 Próximos passos
-
-- Limpar as linhas com colunas deslocadas e unificar categorias de setor.
-- Analisar os investidores que mais aparecem entre os unicórnios.
-- Comparar valor acumulado por país, e não apenas a quantidade.
-- Analisar os unicórnios brasileiros em detalhe.
-
 ## 👤 Autor
 
 **Felipe Matos Pessoa dos Santos** — [LinkedIn](https://linkedin.com/in/felipe-matospessoa) · [GitHub](https://github.com/felipematos14)
